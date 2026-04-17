@@ -1,0 +1,53 @@
+
+
+                                                                      
+
+Copyright (c) 2023 SonicWall, Inc.                                    
+
+                                                                      
+
+                                                                      
+
+
+
+Using username 'admin'.
+Password:
+
+admin@2CB8EDA31382> diag show memory
+
+Total system memory:      65525548 KiB
+Free system memory:       44338696 KiB
+Available system memory:  45591296 KiB
+All Available memory:     45591296 KiB
+
+
+ Memory Usage Report Disabled, Memory Leak Detection Disabled
+Type                Allocated
+
+size-16                498043
+size-32                297495
+size-64                144437
+size-128                52721
+size-256                94290
+size-512                28206
+size-1K                  4695
+size-2K                  5342
+size-4K                  4824
+size-8K                   822
+size-16K                  229
+size-24K                   97
+size-32K                   51
+size-64K                  144
+size-128K                 157
+size-256K                  31
+size-oversize             413
+rbtreeNodeZone              3
+botnetNode                  0
+cacheElem             1091421
+SSO-UserConns               0
+UserConn                49977
+idpState                79516
+gavStreamState              0
+afStreamState               0
+
+admin@2CB8EDA31382> 

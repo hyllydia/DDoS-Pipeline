@@ -1,0 +1,122 @@
+#!grrovy
+pipeline {
+    agent {label "upgrade"}
+    parameters {
+        booleanParam(defaultValue: false,description: '',name:'NSa4700')
+        string(name: 'NSa4700_Version', defaultValue: 'sw_nsa_4700_eng.7.0.1-5095-D5414.bin.sig', description: 'NSa4700 D_latest build')
+        string(name: 'NSa4700_Username', defaultValue: 'admin', description: 'NSa4700 Username')
+        string(name: 'NSa4700_Password', defaultValue: 'sonicwall', description: 'NSa4700 Password ')
+
+        booleanParam(defaultValue: false,description: '',name:'NSa5700')
+        string(name: 'NSa5700_Version', defaultValue: 'sw_nsa_5700_eng.7.0.1-5095-D5414.bin.sig', description: 'NSa5700 D_latest build')
+        string(name: 'NSa5700_Username', defaultValue: 'admin', description: 'NSa5700 Username')
+        string(name: 'NSa5700_Password', defaultValue: 'sonicwall', description: 'NSa5700 Password ')
+
+        booleanParam(defaultValue: false,description: '',name:'NSa6700')
+        string(name: 'NSa6700_Version', defaultValue: 'sw_nsa_6700_eng.7.0.1-5095-D5414.bin.sig', description: 'NSa6700 D_latest build')
+        string(name: 'NSa6700_Username', defaultValue: 'admin', description: 'NSa6700 Username')
+        string(name: 'NSa6700_Password', defaultValue: 'sonicwall', description: 'NSa6700 Password ')
+
+        booleanParam(defaultValue: false,description: '',name:'NSsp10700')
+        string(name: 'NSsp10700_Version', defaultValue: 'sw_nssp_10700_eng.7.0.1-5095-R3600.bin.sig', description: 'NSsp10700 R_latest build')
+        string(name: 'NSsp10700_Username', defaultValue: 'admin', description: 'NSsp10700 Username')
+        string(name: 'NSsp10700_Password', defaultValue: 'sonicwall', description: 'NSsp10700 Password ')
+
+        booleanParam(defaultValue: false,description: '',name:'NSsp11700')
+        string(name: 'NSsp11700_Version', defaultValue: 'sw_nssp_11700_eng.7.0.1-5095-R3600.bin.sig', description: 'NSsp11700 R_latest build')
+        string(name: 'NSsp11700_Username', defaultValue: 'admin', description: 'NSsp11700 Username')
+        string(name: 'NSsp11700_Password', defaultValue: 'sonicwall', description: 'NSsp11700 Password ')
+    }
+    stages {
+        stage("git pull source code"){
+            steps{
+               echo "git pull source code from gitlab"
+               sh "rm -rf ${WORKSPACE}/src"
+               dir('src'){
+                    checkout([$class: 'GitSCM', branches: [[name: '*/master']], extensions: [], userRemoteConfigs: [[credentialsId: 'yhou_gitlab', url: 'http://10.7.1.41/yhou/yhou-python-scritps.git']]])
+               }
+            }
+        }
+        stage("build"){
+            parallel{
+                stage("NSa4700")
+                    {
+                    steps{
+                        script{
+                            if("${params.NSa4700}"=="true"){
+                                println("${a1_hidden}")
+                                sh '''
+                                cd src/Upgrade
+                                pwd
+                                python3 upgrade.py --firewall-type "${a1_hidden}"
+                               '''
+                            }
+                        }
+                    }
+                }
+                stage("NSa5700")
+                    {
+                    steps{
+                        script{
+                            if("${params.NSa5700}"=="true"){
+                                println("${a2_hidden}")
+                                sh '''
+                                cd src/Upgrade
+                                pwd
+                                python3 upgrade.py --firewall-type "${a2_hidden}"
+                               '''
+                            }
+                        }
+                    }
+                }
+                stage("NSa6700")
+                    {
+                    steps{
+                        script{
+                            if("${params.NSa6700}"=="true"){
+                                println("${a3_hidden}")
+                                sh '''
+                                cd src/Upgrade
+                                pwd
+                                python3 upgrade.py --firewall-type "${a3_hidden}"
+                               '''
+                            }
+                        }
+                    }
+                }
+                stage("NSsp10700")
+                    {
+                    steps{
+                        script{
+                            if("${params.NSsp10700}"=="true"){
+                                println("${a4_hidden}")
+                                sh '''
+                                cd src/Upgrade
+                                pwd
+                                python3 upgrade.py --firewall-type "${a4_hidden}"
+                               '''
+                            }
+                        }
+                    }
+                }
+               stage("NSsp11700")
+                    {
+                    steps{
+                        script{
+                            if("${params.NSsp11700}"=="true"){
+                                println("${a5_hidden}")
+                                sh '''
+                                cd src/Upgrade
+                                pwd
+                                python3 upgrade.py --firewall-type "${a5_hidden}"
+                               '''
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+
+    }
+}

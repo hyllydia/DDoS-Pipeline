@@ -1,0 +1,290 @@
+
+
+                                                                      
+
+Copyright (c) 2022 SonicWall, Inc.                                    
+
+                                                                      
+
+                                                                      
+
+
+
+Using username 'admin'.
+Password:
+
+admin@City of Tyler, Texas - 212 North Bonner Avenue - v4.8> diag show cpu
+
+Current MultiCore Status
+Core # | Util(%) | Packet Rate (pps) | Bit Rate (kbps)
+------- --------- ------------------- ----------------
+     0        13                   0                 0
+     1         0                  21                44
+     2         0                  15                60
+     3         0                  42               362
+     4         0                  22                79
+     5         0                  19                54
+     6         0                   5                15
+     7         0                  26               125
+     8         0                  18                58
+     9         0                  21                96
+    10         0                  26               204
+    11         0                  19                97
+    12         0                  13                75
+    13         0                  13               104
+    14         0                  14                57
+    15         0                   9                19
+
+MultiCore Process History for Last Hour (60 minutes ago --> now, kbps):
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,185,17,186,17,29,16,997,341,280,293,330,295,245
+
+CPU Utilization Per Process:
+
+   #       Name          Core        PC           PRI      Total% (secs)  Curr%  (secs)
+ ---- -----------------  ---- --------------   ----------   -------------  -------------
+  16.   eal-intr-thread  00  0x000000000000      normal    1.20 (17.87)   1.03 ( 0.17)
+  17.        tWebMain14  00  0x000000000000     highest    0.04 ( 0.60)   0.92 ( 0.15)
+  18.     tpsuProbeTask  00  0x000000000000      normal    0.33 ( 4.83)   0.31 ( 0.05)
+  19.           tWdTask  00  0x000000000000      normal    0.15 ( 2.27)   0.31 ( 0.05)
+  20.        tWebMain28  00  0x000000000000     highest    0.04 ( 0.65)   0.21 ( 0.03)
+  21.     tCePingSender  00  0x000000000000      normal    0.02 ( 0.28)   0.21 ( 0.03)
+  22.    tBwmClockTimer  00  0x000000000000      normal    0.12 ( 1.80)   0.10 ( 0.02)
+  23.       tSysMonitor  00  0x000000000000      normal    0.10 ( 1.47)   0.10 ( 0.02)
+  24.        tTimerTask  00  0x000000000000      normal    0.06 ( 0.88)   0.10 ( 0.02)
+  25.        tWebMain19  00  0x000000000000     highest    0.04 ( 0.57)   0.10 ( 0.02)
+  26.        tWebMain17  00  0x000000000000     highest    0.02 ( 0.37)   0.10 ( 0.02)
+  27.           tHaTask  00  0x000000000000     highest    0.02 ( 0.32)   0.10 ( 0.02)
+  28.    tInsertLogTask  00  0x000000000000      normal    0.02 ( 0.30)   0.10 ( 0.02)
+  29.           tEmaild  00  0x000000000000      normal    0.02 ( 0.28)   0.10 ( 0.02)
+  30.     pspUpdateTask  00  0x000000000000      normal    0.02 ( 0.28)   0.10 ( 0.02)
+  31.       tWebBkgnd03  00  0x000000000000      normal    0.02 ( 0.28)   0.10 ( 0.02)
+  32.   secPolShad..ask  00  0x000000000000      normal    0.02 ( 0.28)   0.10 ( 0.02)
+  33.   tPptpHandleData  00  0x000000000000      normal    0.02 ( 0.28)   0.10 ( 0.02)
+  34.   tVpnRouteS..ask  00  0x000000000000      normal    0.02 ( 0.28)   0.10 ( 0.02)
+  35.      tDHCPrefresh  00  0x000000000000      normal    0.02 ( 0.28)   0.10 ( 0.02)
+  36.       tsfMiscTask  00  0x000000000000      normal    0.02 ( 0.28)   0.10 ( 0.02)
+  37.   tSubsystem..ask  00  0x000000000000      normal    0.02 ( 0.27)   0.10 ( 0.02)
+  38.   tOfpConHan..r01  00  0x000000000000      normal    0.02 ( 0.27)   0.10 ( 0.02)
+  39.   tOfpConHan..r05  00  0x000000000000      normal    0.02 ( 0.27)   0.10 ( 0.02)
+  40.        tWebListen  00  0x000000000000     highest    0.02 ( 0.25)   0.10 ( 0.02)
+  41.          sonicosv  00  0x000000000000      normal    5.59 (83.02)   0.00 ( 0.00)
+  42.          tAsFlhWr  00  0x000000000000      normal    1.68 (25.00)   0.00 ( 0.00)
+  43.    tHandleNetlink  00  0x000000000000      normal    1.07 (15.90)   0.00 ( 0.00)
+  44.    tRemoteBackupd  00  0x000000000000      normal    0.91 (13.55)   0.00 ( 0.00)
+  45.     tOfpSslvpnSvr  00  0x000000000000      normal    0.62 ( 9.23)   0.00 ( 0.00)
+  46.   tSslvpnSes..Tmr  00  0x000000000000      normal    0.62 ( 9.18)   0.00 ( 0.00)
+  47.        tSpoofTask  00  0x000000000000      normal    0.29 ( 4.33)   0.00 ( 0.00)
+  48.              tCLI  00  0x000000000000     highest    0.22 ( 3.22)   0.00 ( 0.00)
+  49.        tCLIPipeS0  00  0x000000000000           0    0.20 ( 3.02)   0.00 ( 0.00)
+  50.        tsfGenTask  00  0x000000000000      normal    0.15 ( 2.25)   0.00 ( 0.00)
+  51.        tWebMain15  00  0x000000000000     highest    0.10 ( 1.48)   0.00 ( 0.00)
+  52.       tIkeMsgTask  00  0x000000000000      normal    0.06 ( 0.87)   0.00 ( 0.00)
+  53.     tAsyncLogProc  00  0x000000000000      normal    0.06 ( 0.82)   0.00 ( 0.00)
+  54.        tWebMain08  00  0x000000000000     highest    0.04 ( 0.67)   0.00 ( 0.00)
+  55.        tWebMain25  00  0x000000000000     highest    0.04 ( 0.63)   0.00 ( 0.00)
+  56.        tWebMain03  00  0x000000000000     highest    0.04 ( 0.60)   0.00 ( 0.00)
+  57.        tWebMain12  00  0x000000000000     highest    0.04 ( 0.60)   0.00 ( 0.00)
+  58.         tIfaceMon  00  0x000000000000      normal    0.04 ( 0.60)   0.00 ( 0.00)
+  59.        tWebMain06  00  0x000000000000     highest    0.04 ( 0.53)   0.00 ( 0.00)
+  60.             tSshd  00  0x000000000000      normal    0.04 ( 0.53)   0.00 ( 0.00)
+  61.        tWebMain02  00  0x000000000000     highest    0.03 ( 0.48)   0.00 ( 0.00)
+  62.        tWebMain22  00  0x000000000000     highest    0.03 ( 0.48)   0.00 ( 0.00)
+  63.        tWebMain11  00  0x000000000000     highest    0.03 ( 0.47)   0.00 ( 0.00)
+  64.      tMsTimerTask  00  0x000000000000      normal    0.03 ( 0.45)   0.00 ( 0.00)
+  65.        tWebMain07  00  0x000000000000     highest    0.03 ( 0.43)   0.00 ( 0.00)
+  66.        tWebMain04  00  0x000000000000     highest    0.03 ( 0.42)   0.00 ( 0.00)
+  67.        tWebMain24  00  0x000000000000     highest    0.03 ( 0.40)   0.00 ( 0.00)
+  68.        tWebMain13  00  0x000000000000     highest    0.03 ( 0.38)   0.00 ( 0.00)
+  69.   WWAN-mgr-34-ext  00  0x000000000000      normal    0.03 ( 0.38)   0.00 ( 0.00)
+  70.        tWebMain01  00  0x000000000000     highest    0.02 ( 0.35)   0.00 ( 0.00)
+  71.        tWebMain26  00  0x000000000000     highest    0.02 ( 0.35)   0.00 ( 0.00)
+  72.    myArpTimerTask  00  0x000000000000      normal    0.02 ( 0.33)   0.00 ( 0.00)
+  73.          tTmrTask  00  0x000000000000      normal    0.02 ( 0.33)   0.00 ( 0.00)
+  74.        tWebMain23  00  0x000000000000     highest    0.02 ( 0.32)   0.00 ( 0.00)
+  75.     tHaPolicyMgmt  00  0x000000000000     highest    0.02 ( 0.32)   0.00 ( 0.00)
+  76.          tRuleTmr  00  0x000000000000      normal    0.02 ( 0.32)   0.00 ( 0.00)
+  77.        tWebMain16  00  0x000000000000     highest    0.02 ( 0.30)   0.00 ( 0.00)
+  78.        tWebMain20  00  0x000000000000     highest    0.02 ( 0.30)   0.00 ( 0.00)
+  79.      tNdpGlueTask  00  0x000000000000      higher    0.02 ( 0.30)   0.00 ( 0.00)
+  80.    tSchedObjTimer  00  0x000000000000      normal    0.02 ( 0.30)   0.00 ( 0.00)
+  81.      tMainLogTask  00  0x000000000000      normal    0.02 ( 0.30)   0.00 ( 0.00)
+  82.        tWebMain18  00  0x000000000000     highest    0.02 ( 0.28)   0.00 ( 0.00)
+  83.             tSarc  00  0x000000000000      normal    0.02 ( 0.28)   0.00 ( 0.00)
+  84.       tNetMonXmit  00  0x000000000000      normal    0.02 ( 0.28)   0.00 ( 0.00)
+  85.         v6Control  00  0x000000000000      normal    0.02 ( 0.28)   0.00 ( 0.00)
+  86.    tInsertHighLog  00  0x000000000000      normal    0.02 ( 0.28)   0.00 ( 0.00)
+  87.         tPmtuRcvd  00  0x000000000000      normal    0.02 ( 0.28)   0.00 ( 0.00)
+  88.         myArpTask  00  0x000000000000      normal    0.02 ( 0.28)   0.00 ( 0.00)
+  89.       tUlaBkgTask  00  0x000000000000      normal    0.02 ( 0.28)   0.00 ( 0.00)
+  90.        tPppoeTask  00  0x000000000000      normal    0.02 ( 0.28)   0.00 ( 0.00)
+  91.        tWebMain21  00  0x000000000000     highest    0.02 ( 0.27)   0.00 ( 0.00)
+  92.   tFwAWSServ..API  00  0x000000000000      higher    0.02 ( 0.27)   0.00 ( 0.00)
+  93.        tWlbDnsLkp  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+  94.     tSpoofArpTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+  95.     cloudSyncTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+  96.        reportTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+  97.         tIphTimer  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+  98.       pCapFtpTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+  99.     tAsyncNameLkp  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 100.   tAsyncHiLogProc  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 101.      tDumpLogTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 102.   tDumpLogFtpTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 103.         tSdwanGrp  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 104.      tAftrChgRcvd  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 105.      tSmSwitchCfg  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 106.       tDecRuleTmr  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 107.       tDosRuleTmr  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 108.         tDnsProxy  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 109.          tDnsTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 110.       tWebBkgnd01  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 111.       tWebBkgnd02  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 112.       tWebBkgnd04  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 113.       tWebBkgnd05  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 114.       tWebBkgnd06  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 115.         tPptpTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 116.         tDHCPC_34  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 117.    tCrtURLMsgTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 118.        tApiSesMgr  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 119.   tApiAdminM..Mgr  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 120.   tDhcpsDiscovery  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 121.          tSnmpTmr  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 122.    setGmsMgmtPlcy  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 123.   tHaHtmlPostTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 124.          tWSMTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 125.       tCfsCmnTask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 126.   tSonicPoin..ask  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 127.       tsfTaskBulk  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 128.       tSfTaskPoll  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 129.      tsfAppServer  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 130.      tsfGmsServer  00  0x000000000000      normal    0.02 ( 0.27)   0.00 ( 0.00)
+ 131.   dumpAuditR..ask  00  0x000000000000       lower    0.02 ( 0.27)   0.00 ( 0.00)
+ 132.         tsfTaskDB  00  0x000000000000      lowest    0.02 ( 0.27)   0.00 ( 0.00)
+ 133.        tsfTaskDBG  00  0x000000000000      lowest    0.02 ( 0.27)   0.00 ( 0.00)
+ 134.      tSwSnmpTrapd  00  0x000000000000      normal    0.02 ( 0.25)   0.00 ( 0.00)
+ 135.   tOfpConHan..r00  00  0x000000000000      normal    0.02 ( 0.25)   0.00 ( 0.00)
+ 136.   tOfpConHan..r02  00  0x000000000000      normal    0.02 ( 0.25)   0.00 ( 0.00)
+ 137.   tOfpConHan..r03  00  0x000000000000      normal    0.02 ( 0.25)   0.00 ( 0.00)
+ 138.   tOfpConHan..r04  00  0x000000000000      normal    0.02 ( 0.25)   0.00 ( 0.00)
+ 139.   tOfpConHan..r06  00  0x000000000000      normal    0.02 ( 0.25)   0.00 ( 0.00)
+ 140.   tOfpConHan..r07  00  0x000000000000      normal    0.02 ( 0.25)   0.00 ( 0.00)
+ 141.      tL2Discovery  00  0x000000000000      normal    0.02 ( 0.25)   0.00 ( 0.00)
+ 142.   tRecordLat..ert  00  0x000000000000       lower    0.02 ( 0.25)   0.00 ( 0.00)
+ 143.        tWebMain05  00  0x000000000000     highest    0.01 ( 0.22)   0.00 ( 0.00)
+ 144.        tWebMain10  00  0x000000000000     highest    0.01 ( 0.22)   0.00 ( 0.00)
+ 145.        tWebMain27  00  0x000000000000     highest    0.01 ( 0.22)   0.00 ( 0.00)
+ 146.              tNtp  00  0x000000000000      normal    0.01 ( 0.20)   0.00 ( 0.00)
+ 147.              zNSM  00  0x000000000000      normal    0.01 ( 0.20)   0.00 ( 0.00)
+ 148.        tWebMain09  00  0x000000000000     highest    0.01 ( 0.18)   0.00 ( 0.00)
+ 149.        tWebMain30  00  0x000000000000     highest    0.01 ( 0.18)   0.00 ( 0.00)
+ 150.        tWebMain29  00  0x000000000000     highest    0.01 ( 0.17)   0.00 ( 0.00)
+ 151.        tsfTaskLoc  00  0x000000000000      normal    0.01 ( 0.12)   0.00 ( 0.00)
+ 153.       tDnsRslvMgr  00  0x000000000000      normal    0.00 ( 0.07)   0.00 ( 0.00)
+ 155.             zOSPF  00  0x000000000000      higher    0.00 ( 0.05)   0.00 ( 0.00)
+ 156.              zBGP  00  0x000000000000      higher    0.00 ( 0.05)   0.00 ( 0.00)
+ 157.              zRIP  00  0x000000000000      higher    0.00 ( 0.03)   0.00 ( 0.00)
+ 158.           zRIPNGD  00  0x000000000000      higher    0.00 ( 0.03)   0.00 ( 0.00)
+ 159.           zOSPF6D  00  0x000000000000      higher    0.00 ( 0.03)   0.00 ( 0.00)
+ 160.          tCIATask  00  0x000000000000      normal    0.00 ( 0.03)   0.00 ( 0.00)
+ 161.          sonicosv  00  0x000000000000      normal    0.00 ( 0.02)   0.00 ( 0.00)
+ 162.          tPortMgr  00  0x000000000000      normal    0.00 ( 0.02)   0.00 ( 0.00)
+ 163.        tNetObjMgr  00  0x000000000000      normal    0.00 ( 0.02)   0.00 ( 0.00)
+ 164.              tSip  00  0x000000000000      normal    0.00 ( 0.02)   0.00 ( 0.00)
+ 165.       tWebRdrct01  00  0x000000000000     highest    0.00 ( 0.00)   0.00 ( 0.00)
+ 166.       tWebRdrct02  00  0x000000000000     highest    0.00 ( 0.00)   0.00 ( 0.00)
+ 167.       tWebRdrct03  00  0x000000000000     highest    0.00 ( 0.00)   0.00 ( 0.00)
+ 168.       tWebRdrct04  00  0x000000000000     highest    0.00 ( 0.00)   0.00 ( 0.00)
+ 169.       tWebRdrct05  00  0x000000000000     highest    0.00 ( 0.00)   0.00 ( 0.00)
+ 170.       tWebRdrct06  00  0x000000000000     highest    0.00 ( 0.00)   0.00 ( 0.00)
+ 171.         tHwEnvMon  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 172.    t3rdAppHandler  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 173.     dhcpc6Inotify  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 174.           tNetMon  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 175.   tNSecsTimerTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 176.         tIphRoute  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 177.     tAsAuditLogWr  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 178.         tAlertLed  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 179.      tZgPollWanUp  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 180.      tSqlcAppTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 181.           tNhpGbg  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 182.      tUssRecvTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 183.   tL2tpClientTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 184.     tL2tpDataTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 185.      tIpFragClean  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 186.       tIkeUdpTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 187.        tIkeReaper  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 188.         tOcspTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 189.     tVpnHaSeqTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 190.     tOcspSchedule  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 191.         tWebProxy  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 192.         tLdapTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 193.    tLdapAsyncTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 194.        tCIARxTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 195.             tDHCP  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 196.          tDhcpRcv  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 197.    gavUftpCleaner  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 198.   tgav_sbox_timer  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 199.   tDEACheckD..ver  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 200.            tSnmpd  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 201.    tHaMonitorTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 202.   tCeClientS..ask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 203.            tDDNSS  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 204.      tSpTunnelAge  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 205.   tSpApiResp..er0  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 206.   tSpApiResp..er1  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 207.   tSpApiResp..er2  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 208.   tSpApiResp..er3  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 209.   tSpApiResp..er4  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 210.   tSpApiResp..er5  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 211.   tSpApiResp..er6  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 212.   tSpApiResp..er7  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 213.   tSpApiReqH..er0  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 214.   tSpApiReqH..er1  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 215.   tSpApiReqH..er2  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 216.   tSpApiReqH..er3  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 217.   tSpApiReqH..er4  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 218.   tSpApiReqH..er5  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 219.   tSpApiReqH..er6  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 220.   tSpApiReqH..er7  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 221.   tWaveLicen..k01  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 222.   tWaveLicen..k02  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 223.   tWaveLicen..k03  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 224.   tWaveLicen..k04  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 225.      tSdpMainTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 226.     tSonicPointPT  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 227.          tSpStats  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 228.          tBandOpt  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 229.   tSpGwPollI..ask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 230.         tsfTaskRt  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 231.    tsfAppHtServer  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 232.    tsfGmsHtServer  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 233.        tsfTaskGeo  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 234.        tLMClientd  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 235.      tAwsS3Client  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 236.      dhcpc6RTTask  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 237.     tExtSwitchMgr  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 238.          tL2RxMgr  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 239.          cfsTimer  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 240.   tgav_cloud..mer  00  0x000000000000      normal    0.00 ( 0.00)   0.00 ( 0.00)
+ 241.   tExtSnwlSw..ter  00  0x000000000000       lower    0.00 ( 0.00)   0.00 ( 0.00)
+
+                    Core 00  Task Total           16.00 (237.60)     4.93 ( 0.80) 
+                                   Idle           83.14 (1234.48)    86.60 ( 1.40) 
+                                 System            0.86 (12.70)     9.28 ( 0.15) 
+
+CPU 0 Monitor:
+     Current 1s CPU Utilization: 13.40%
+    Current 10s CPU Utilization: 16.17%
+  Total Average CPU Utilization: 16.86%
+
+CPU Utilization History for Last Minute (60 seconds ago --> now):
+2,7,10,7,11,4,11,9,7,13,16,11,4,9,9,18,6,13,13,5,9,6,11,9,5,18,6,19,4,9,8,8,11,9,9,6,9,10,10,9,13,16,7,12,7,6,6,8,12,6,10,8,11,10,7,8,12,12,6,13
+
+CPU Utilization History for Last Hour (60 minutes ago --> now):
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,87,15,13,8,8,8,8,11,9,11,15,12,16,12,9
+
+CPU Utilization History for Last Day (24 hours ago --> now):
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+CPU Utilization History for Last Month (30 days ago --> now):
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+admin@City of Tyler, Texas - 212 North Bonner Avenue - v4.8> 
